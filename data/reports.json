@@ -1,0 +1,41 @@
+[
+  {
+    "id": "rep-seed-001",
+    "locality": "Bellandur",
+    "segment_id": "seg_hsr_bel",
+    "road_name": "ORR - Agara to Bellandur",
+    "water_depth_cm": 45,
+    "severity": "severe",
+    "description": "Knee-deep waterlogging near Ecospace service road; two-wheelers stalled.",
+    "reporter_type": "Citizen",
+    "upvotes": 7,
+    "timestamp": "2026-11-28T18:30:00Z",
+    "provenance": "USER_REPORT"
+  },
+  {
+    "id": "rep-seed-002",
+    "locality": "Silk Board / Madiwala",
+    "segment_id": "seg_kor_silk",
+    "road_name": "Hosur Rd - Silk Board",
+    "water_depth_cm": 35,
+    "severity": "severe",
+    "description": "Underpass approach accumulating runoff; single-lane movement.",
+    "reporter_type": "Traffic Volunteer",
+    "upvotes": 5,
+    "timestamp": "2026-11-28T19:05:00Z",
+    "provenance": "USER_REPORT"
+  },
+  {
+    "id": "rep-seed-003",
+    "locality": "Ejipura",
+    "segment_id": "seg_dom_eji",
+    "road_name": "Inner Ring Rd - Ejipura",
+    "water_depth_cm": 22,
+    "severity": "moderate",
+    "description": "Drainage overflow near signal, slow traffic.",
+    "reporter_type": "Citizen",
+    "upvotes": 3,
+    "timestamp": "2026-11-28T19:20:00Z",
+    "provenance": "USER_REPORT"
+  }
+]

@@ -1,0 +1,9 @@
+[submodule "datasets/sources/India-Flood-Inventory"]
+	path = datasets/sources/India-Flood-Inventory
+	url = https://github.com/hydrosenselab/India-Flood-Inventory.git
+[submodule "datasets/sources/SenForFlood"]
+	path = datasets/sources/SenForFlood
+	url = https://github.com/menimato/SenForFlood.git
+[submodule "datasets/sources/UrbanSARFloods"]
+	path = datasets/sources/UrbanSARFloods
+	url = https://github.com/jie666-6/UrbanSARFloods.git
